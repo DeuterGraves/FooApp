@@ -23,5 +23,8 @@ module FooApp
     #
     # config.time_zone = "Central Time (US & Canada)"
     # config.eager_load_paths << Rails.root.join("extras")
+
+    # generate Rspec tests with scaffold generators
+    config.generators.test_framework = :rspec
   end
 end
